@@ -58,7 +58,10 @@
       "entry": "main_cs",
       "bindings": "s:786432,u:20",
       "dispatch": "96,1,1",
-      "notes": "computenbody pass 1: 24576 Particles (32 B) + UBO 20 B; dispatch numParticles/256, workgroup (256)."
+      "notes": "computenbody pass 1: 24576 Particles (32 B) + UBO 20 B; dispatch numParticles/256, workgroup (256).",
+      "init": [
+        "1:0ad7233c006000006f12033b0000403fcdcc4c3d"
+      ]
     },
     {
       "name": "nbody_integrate",
@@ -66,7 +69,10 @@
       "entry": "main_cs",
       "bindings": "s:786432,u:8",
       "dispatch": "96,1,1",
-      "notes": "computenbody pass 2: 24576 Particles (32 B) + UBO 8 B; dispatch numParticles/256, workgroup (256)."
+      "notes": "computenbody pass 2: 24576 Particles (32 B) + UBO 8 B; dispatch numParticles/256, workgroup (256).",
+      "init": [
+        "1:0ad7233c00600000"
+      ]
     },
     {
       "name": "particles",
@@ -74,7 +80,10 @@
       "entry": "main_cs",
       "bindings": "s:8388608,s:8388608,u:16",
       "dispatch": "1024,1,1",
-      "notes": "computeparticles: 262144 Particles (32 B) in + out + UBO 16 B; dispatch PARTICLE_COUNT/256, workgroup (256)."
+      "notes": "computeparticles: 262144 Particles (32 B) in + out + UBO 16 B; dispatch PARTICLE_COUNT/256, workgroup (256).",
+      "init": [
+        "2:0ad7233c0000003f0000003f00000400"
+      ]
     },
     {
       "name": "rayquery",
